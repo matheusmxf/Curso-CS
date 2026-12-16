@@ -12,3 +12,4 @@
 /Users/Matheus/Curso C#/TrabalhandoComArquivos/obj/Debug/net10.0/TrabalhandoComArquivos.pdb
 /Users/Matheus/Curso C#/TrabalhandoComArquivos/obj/Debug/net10.0/TrabalhandoComArquivos.genruntimeconfig.cache
 /Users/Matheus/Curso C#/TrabalhandoComArquivos/obj/Debug/net10.0/ref/TrabalhandoComArquivos.dll
+/Users/Matheus/Curso C#/TrabalhandoComArquivos/obj/Debug/net10.0/TrabalhandoComArquivos.sourcelink.json

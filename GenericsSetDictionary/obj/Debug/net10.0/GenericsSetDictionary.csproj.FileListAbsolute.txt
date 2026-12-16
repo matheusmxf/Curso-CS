@@ -1,0 +1,15 @@
+/Users/Matheus/Curso C#/GenericsSetDictionary/bin/Debug/net10.0/GenericsSetDictionary
+/Users/Matheus/Curso C#/GenericsSetDictionary/bin/Debug/net10.0/GenericsSetDictionary.deps.json
+/Users/Matheus/Curso C#/GenericsSetDictionary/bin/Debug/net10.0/GenericsSetDictionary.runtimeconfig.json
+/Users/Matheus/Curso C#/GenericsSetDictionary/bin/Debug/net10.0/GenericsSetDictionary.dll
+/Users/Matheus/Curso C#/GenericsSetDictionary/bin/Debug/net10.0/GenericsSetDictionary.pdb
+/Users/Matheus/Curso C#/GenericsSetDictionary/obj/Debug/net10.0/GenericsSetDictionary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Matheus/Curso C#/GenericsSetDictionary/obj/Debug/net10.0/GenericsSetDictionary.AssemblyInfoInputs.cache
+/Users/Matheus/Curso C#/GenericsSetDictionary/obj/Debug/net10.0/GenericsSetDictionary.AssemblyInfo.cs
+/Users/Matheus/Curso C#/GenericsSetDictionary/obj/Debug/net10.0/GenericsSetDictionary.csproj.CoreCompileInputs.cache
+/Users/Matheus/Curso C#/GenericsSetDictionary/obj/Debug/net10.0/GenericsSetDictionary.sourcelink.json
+/Users/Matheus/Curso C#/GenericsSetDictionary/obj/Debug/net10.0/GenericsSetDictionary.dll
+/Users/Matheus/Curso C#/GenericsSetDictionary/obj/Debug/net10.0/refint/GenericsSetDictionary.dll
+/Users/Matheus/Curso C#/GenericsSetDictionary/obj/Debug/net10.0/GenericsSetDictionary.pdb
+/Users/Matheus/Curso C#/GenericsSetDictionary/obj/Debug/net10.0/GenericsSetDictionary.genruntimeconfig.cache
+/Users/Matheus/Curso C#/GenericsSetDictionary/obj/Debug/net10.0/ref/GenericsSetDictionary.dll

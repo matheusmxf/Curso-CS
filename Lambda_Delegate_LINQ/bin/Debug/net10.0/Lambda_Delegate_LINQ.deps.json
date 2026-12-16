@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Lambda_Delegate_LINQ/1.0.0": {
+        "runtime": {
+          "Lambda_Delegate_LINQ.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lambda_Delegate_LINQ/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

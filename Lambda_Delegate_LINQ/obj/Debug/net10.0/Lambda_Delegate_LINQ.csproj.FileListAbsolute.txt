@@ -1,0 +1,15 @@
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/obj/Debug/net10.0/Lambda_Delegate_LINQ.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/obj/Debug/net10.0/Lambda_Delegate_LINQ.AssemblyInfoInputs.cache
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/obj/Debug/net10.0/Lambda_Delegate_LINQ.AssemblyInfo.cs
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/obj/Debug/net10.0/Lambda_Delegate_LINQ.csproj.CoreCompileInputs.cache
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/obj/Debug/net10.0/Lambda_Delegate_LINQ.sourcelink.json
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/bin/Debug/net10.0/Lambda_Delegate_LINQ
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/bin/Debug/net10.0/Lambda_Delegate_LINQ.deps.json
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/bin/Debug/net10.0/Lambda_Delegate_LINQ.runtimeconfig.json
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/bin/Debug/net10.0/Lambda_Delegate_LINQ.dll
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/bin/Debug/net10.0/Lambda_Delegate_LINQ.pdb
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/obj/Debug/net10.0/Lambda_Delegate_LINQ.dll
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/obj/Debug/net10.0/refint/Lambda_Delegate_LINQ.dll
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/obj/Debug/net10.0/Lambda_Delegate_LINQ.pdb
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/obj/Debug/net10.0/Lambda_Delegate_LINQ.genruntimeconfig.cache
+/Users/Matheus/Curso C#/Lambda_Delegate_LINQ/obj/Debug/net10.0/ref/Lambda_Delegate_LINQ.dll
